@@ -263,5 +263,5 @@ The layout is mobile-first and tuned across the full range of common breakpoints
 ---
 
 ## Web App Demo
-### [🌐 See Online Product Catalog Web App](https://product-catalog-next-app.netlify.app)
+### [🌐 See Online Product Catalog Web App](https://product-catalog-web-app.netlify.app)
 
